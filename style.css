@@ -1,0 +1,181 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: black;
+  padding: clamp(0.5rem, 4vw, 1rem);
+}
+
+.calculator {
+  background-color: black;
+  width: 100%;
+  max-width: clamp(280px, 90vw, 400px);
+  border-radius: clamp(20px, 8vw, 30px);
+  padding: clamp(0.5rem, 3vw, 1rem);
+  display: flex;
+  flex-direction: column;
+  gap: clamp(0.5rem, 2vw, 1rem);
+  margin: 0 auto;
+}
+
+#input {
+  width: 100%;
+  padding: clamp(0.5rem, 3vw, 1rem);
+  font-size: clamp(1.5rem, 8vw, 2.5rem);
+  text-align: right;
+  border: none;
+  background-color: black;
+  color: white;
+  outline: none;
+  margin-bottom: clamp(0.3rem, 2vw, 0.5rem);
+  overflow-x: auto;
+  white-space: nowrap;
+  -webkit-overflow-scrolling: touch;
+}
+
+.inputs {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: clamp(0.4rem, 2vw, 0.8rem);
+}
+
+button {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  border: none;
+  border-radius: 50%;
+  font-size: clamp(1rem, 4vw, 1.6rem);
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+button:not(.operator):not(.function) {
+  background-color: #333;
+  color: white;
+}
+
+button:not(.operator):not(.function):hover {
+  background-color: #444;
+}
+
+.function {
+  background-color: #a5a5a5;
+  color: black;
+}
+
+.function:hover {
+  background-color: #8f8f8f;
+}
+
+.operator {
+  background-color: #007bff;
+  color: white;
+}
+
+.operator:hover {
+  background-color: #006ae0;
+}
+
+@media screen and (max-width: 400px) {
+  .calculator {
+    padding: clamp(0.4rem, 2.5vw, 0.6rem);
+    border-radius: 15px;
+  }
+
+  #input {
+    font-size: clamp(1.2rem, 7vw, 1.8rem);
+    padding: clamp(0.4rem, 2vw, 0.6rem);
+  }
+
+  .inputs {
+    gap: clamp(0.3rem, 1.5vw, 0.5rem);
+  }
+
+  button {
+    font-size: clamp(0.9rem, 3.5vw, 1.2rem);
+  }
+}
+
+@media screen and (min-width: 481px) and (max-width: 768px) {
+  .calculator {
+    max-width: clamp(350px, 80vw, 500px);
+    padding: clamp(0.8rem, 3vw, 1.2rem);
+    border-radius: 25px;
+  }
+
+  #input {
+    font-size: clamp(1.8rem, 7vw, 2.8rem);
+    padding: clamp(0.8rem, 3vw, 1.2rem);
+  }
+
+  .inputs {
+    gap: clamp(0.6rem, 2vw, 1rem);
+  }
+
+  button {
+    font-size: clamp(1.2rem, 4vw, 1.8rem);
+  }
+}
+
+@media screen and (min-width: 769px) {
+  .calculator {
+    max-width: clamp(400px, 50vw, 450px);
+    padding: clamp(1rem, 2vw, 1.5rem);
+    border-radius: 35px;
+  }
+
+  #input {
+    font-size: clamp(2rem, 6vw, 3rem);
+    padding: clamp(1rem, 2vw, 1.5rem);
+  }
+
+  .inputs {
+    gap: clamp(0.8rem, 2vw, 1.2rem);
+  }
+
+  button {
+    font-size: clamp(1.4rem, 3vw, 2rem);
+  }
+}
+
+@media screen and (orientation: landscape) and (max-height: 500px) {
+  body {
+    padding: clamp(0.3rem, 2vw, 0.5rem);
+  }
+
+  .calculator {
+    max-width: clamp(500px, 80vw, 600px);
+    padding: clamp(0.5rem, 2vw, 0.8rem);
+  }
+
+  #input {
+    font-size: clamp(1.5rem, 5vw, 2rem);
+  }
+
+  .inputs {
+    gap: clamp(0.4rem, 1.5vw, 0.6rem);
+  }
+
+  button {
+    font-size: clamp(1rem, 3vw, 1.4rem);
+  }
+}
+
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+  .calculator {
+    border-radius: clamp(25px, 8vw, 35px);
+  }
+
+  button {
+    font-weight: 600;
+  }
+}

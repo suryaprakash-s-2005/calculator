@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculator</title>
+    <link rel="shortcut icon" href="Sources/icon.png" type="image/x-icon" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="calculator">
+      <input type="text" id="input" readonly aria-label="Calculator Display" />
+
+      <div class="inputs">
+        <button class="function" onclick="clearInput()" aria-label="Clear">
+          C
+        </button>
+        <button
+          class="function"
+          onclick="toggleSign()"
+          aria-label="Toggle Sign"
+        >
+          ±
+        </button>
+        <button
+          class="function"
+          onclick="appendToDisplay('%')"
+          aria-label="Percentage"
+        >
+          %
+        </button>
+        <button
+          class="operator"
+          onclick="appendToDisplay('/')"
+          aria-label="Divide"
+        >
+          ÷
+        </button>
+
+        <button onclick="appendToDisplay('7')" aria-label="Seven">7</button>
+        <button onclick="appendToDisplay('8')" aria-label="Eight">8</button>
+        <button onclick="appendToDisplay('9')" aria-label="Nine">9</button>
+        <button
+          class="operator"
+          onclick="appendToDisplay('*')"
+          aria-label="Multiply"
+        >
+          ×
+        </button>
+
+        <button onclick="appendToDisplay('4')" aria-label="Four">4</button>
+        <button onclick="appendToDisplay('5')" aria-label="Five">5</button>
+        <button onclick="appendToDisplay('6')" aria-label="Six">6</button>
+        <button
+          class="operator"
+          onclick="appendToDisplay('-')"
+          aria-label="Subtract"
+        >
+          −
+        </button>
+
+        <button onclick="appendToDisplay('1')" aria-label="One">1</button>
+        <button onclick="appendToDisplay('2')" aria-label="Two">2</button>
+        <button onclick="appendToDisplay('3')" aria-label="Three">3</button>
+        <button
+          class="operator"
+          onclick="appendToDisplay('+')"
+          aria-label="Add"
+        >
+          +
+        </button>
+
+        <button onclick="appendToDisplay('0')" aria-label="Zero">0</button>
+        <button onclick="appendToDisplay('00')" aria-label="Double Zero">
+          00
+        </button>
+        <button onclick="appendToDisplay('.')" aria-label="Decimal">.</button>
+        <button class="operator" onclick="calculate()" aria-label="Equals">
+          =
+        </button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
